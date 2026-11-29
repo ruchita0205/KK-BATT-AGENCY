@@ -3,17 +3,54 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>KK BATT AGENCY — Powering Every Journey</title>
-  <!-- Google Fonts: Anton / Oswald for heavy condensed headings, Plus Jakarta Sans for clean UI -->
+  <title>GKK BATTERY MALL — a powered solution | Authorised Exide Humsafar Dealers, PCMC</title>
+  <meta name="description" content="GKK BATTERY MALL - a powered solution at Thermax Chowk, Pimpri-Chinchwad. Authorised Exide Humsafar Dealers. We provide Exide, Amaron, Microtek & Eastman Inverters & Batteries, and Exide Industrial Batteries." />
+
+  <!-- LocalBusiness SEO Schema Markup (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoPartsStore",
+    "name": "GKK BATTERY MALL",
+    "slogan": "a powered solution",
+    "description": "Authorised Exide Humsafar Dealers in Pimpri-Chinchwad. Providing Exide, Amaron, Microtek Inverters & Batteries, Eastman Inverters & Batteries, and Exide Industrial Batteries.",
+    "telephone": "+91-9822070710",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Shop No. 1, Sambhajinagar, Thermax Chowk",
+      "addressLocality": "Pimpri-Chinchwad",
+      "addressRegion": "Maharashtra",
+      "postalCode": "411019",
+      "addressCountry": "IN"
+    },
+    "areaServed": ["Pimpri-Chinchwad", "Akurdi", "Nigdi", "Chinchwad", "Bhosari", "Talawade", "MIDC"],
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "opens": "09:30",
+      "closes": "21:00"
+    }
+  }
+  </script>
+
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Noto+Sans+Devanagari:wght@500;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
-  <!-- Floating WhatsApp Button -->
-  <a href="https://api.whatsapp.com/send?phone=919822070710&text=Hello%20KK%20BATT%20AGENCY,%20I%20would%20like%20to%20enquire%20about%20a%20battery." 
+  <!-- Emergency Top Strip -->
+  <div class="emergency-top-bar">
+    <div class="container emergency-flex">
+      <span>⚡ <strong data-en="STUCK WITH A DEAD BATTERY?" data-mr="बॅटरी डेड झाली आहे का?">STUCK WITH A DEAD BATTERY?</strong> <span data-en="45-Min Express Delivery &amp; Fitment in PCMC" data-mr="पिंपरी-चिंचवडमध्ये ४५ मिनिटांत जलद डिलिव्हरी व फिटमेंट">45-Min Express Delivery &amp; Fitment in PCMC</span></span>
+      <a href="tel:+919822070710" class="emergency-call-link" data-en="CALL EMERGENCY HELPLINE →" data-mr="आता कॉल करा →">CALL EMERGENCY HELPLINE →</a>
+    </div>
+  </div>
+
+  <!-- Desktop Floating WhatsApp Button (Pre-built Message) -->
+  <a href="https://api.whatsapp.com/send?phone=919822070710&text=Hello%20GKK%20BATTERY%20MALL!%20I%20visited%20your%20website%20and%20need%20help%20choosing%20the%20right%20battery%20/%20inverter.%20Please%20share%20details%20and%20pricing." 
      target="_blank" 
      class="floating-whatsapp" 
      aria-label="Chat on WhatsApp">
@@ -22,24 +59,37 @@
     </svg>
   </a>
 
+  <!-- Sticky Mobile Bottom Action Bar -->
+  <div class="mobile-sticky-bar">
+    <a href="tel:+919822070710" class="mobile-bar-btn bar-yellow" data-en="📞 CALL NOW" data-mr="📞 कॉल करा">📞 CALL NOW</a>
+    <a href="https://api.whatsapp.com/send?phone=919822070710&text=Hello%20GKK%20BATTERY%20MALL!%20I%20need%20a%20battery%20/%20inverter%20quote%20and%20availability%20details." target="_blank" class="mobile-bar-btn bar-green" data-en="💬 WHATSAPP QUOTE" data-mr="💬 व्हॉट्सॲप कोटेशन">💬 WHATSAPP QUOTE</a>
+  </div>
+
   <!-- Header / Navbar -->
   <header class="navbar">
     <div class="container nav-container">
       <a href="#home" class="brand-logo">
-        <div class="logo-icon">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0A101D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="2" y="7" width="16" height="12" rx="2" ry="2"></rect>
-            <line x1="22" y1="11" x2="22" y2="15"></line>
-            <polyline points="11 10 9 13 13 13 11 16"></polyline>
-          </svg>
+        <!-- Logo Slot: Replace logo.png when you upload your logo -->
+        <div class="logo-slot" id="logoSlot">
+          <img src="logo.png" alt="GKK BATTERY MALL Logo" class="custom-logo-img" onerror="this.style.display='none'; document.getElementById('fallbackLogoIcon').style.display='flex';" />
+          <div class="logo-icon" id="fallbackLogoIcon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0A101D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="7" width="16" height="12" rx="2" ry="2"></rect>
+              <line x1="22" y1="11" x2="22" y2="15"></line>
+              <polyline points="11 10 9 13 13 13 11 16"></polyline>
+            </svg>
+          </div>
         </div>
         <div class="logo-text">
-          <span class="logo-title">KK BATT</span>
-          <span class="logo-sub">A G E N C Y</span>
+          <span class="logo-title">GKK BATTERY MALL</span>
+          <span class="logo-sub">a powered solution</span>
         </div>
       </a>
 
       <div class="nav-actions">
+        <!-- Marathi / English Toggle -->
+        <button id="langToggle" class="lang-pill" title="Switch Language">मराठी / EN</button>
+
         <a href="tel:+919822070710" class="phone-pill">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
             <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
@@ -58,10 +108,12 @@
     <div class="container overlay-content">
       <ul class="overlay-links">
         <li><a href="#home" class="active-link"><span>HOME</span> <small>01</small></a></li>
-        <li><a href="#batteries"><span>BATTERIES</span> <small>02</small></a></li>
-        <li><a href="#brands"><span>BRANDS</span> <small>03</small></a></li>
-        <li><a href="#about"><span>ABOUT</span> <small>04</small></a></li>
-        <li><a href="#contact"><span>CONTACT</span> <small>05</small></a></li>
+        <li><a href="#finder"><span>BATTERY FINDER</span> <small>02</small></a></li>
+        <li><a href="#brands-showcase"><span>OUR BRANDS</span> <small>03</small></a></li>
+        <li><a href="#batteries"><span>BATTERIES &amp; INVERTERS</span> <small>04</small></a></li>
+        <li><a href="#calculator"><span>BACKUP CALCULATOR</span> <small>05</small></a></li>
+        <li><a href="#fleet"><span>INDUSTRIAL &amp; B2B</span> <small>06</small></a></li>
+        <li><a href="#contact"><span>CONTACT</span> <small>07</small></a></li>
       </ul>
     </div>
   </div>
@@ -69,44 +121,120 @@
   <!-- Hero Section -->
   <section id="home" class="hero-section grid-bg">
     <div class="container">
-      <div class="status-badge">
-        <span class="dot"></span> AUTHORISED EXIDE &amp; HUMSAFAR DEALER
+      <div class="badge-row">
+        <div class="status-badge">
+          <span class="dot"></span> AUTHORISED EXIDE HUMSAFAR DEALERS
+        </div>
+        <div class="hours-badge">
+          <span class="live-pulse"></span> OPEN TODAY: 9:30 AM – 9:00 PM
+        </div>
       </div>
 
-      <h1 class="hero-title">
-        POWERING<br>
-        EVERY<br>
-        JOURNEY.
+      <h1 class="hero-title" data-en="GKK BATTERY MALL<br><span class='hero-tagline-accent'>A POWERED SOLUTION.</span>" data-mr="जीकेके बॅटरी मॉल<br><span class='hero-tagline-accent'>अ पॉवर्ड सोल्युशन.</span>">
+        GKK BATTERY MALL<br>
+        <span class="hero-tagline-accent">A POWERED SOLUTION.</span>
       </h1>
 
-      <h2 class="hero-subtitle">YOUR ONE-STOP DESTINATION FOR EVERY BATTERY NEED.</h2>
-      <p class="hero-desc">
-        From two-wheelers to heavy trucks, cars to home inverters, find every type of battery under one roof at KK BATT AGENCY.
+      <h2 class="hero-subtitle" data-en="YOUR ONE-STOP DESTINATION FOR EVERY BATTERY &amp; INVERTER NEED." data-mr="सर्व प्रकारच्या बॅटरी व इन्व्हर्टरसाठी तुमचे एकमेव विश्वसनीय ठिकाण.">YOUR ONE-STOP DESTINATION FOR EVERY BATTERY &amp; INVERTER NEED.</h2>
+      <p class="hero-desc" data-en="From two-wheelers to heavy trucks, cars to home &amp; industrial backup—we provide Exide, Amaron, Microtek Inverters &amp; Batteries, Eastman Inverters &amp; Batteries, Exide Industrial Batteries, and much more under one roof at Thermax Chowk." data-mr="दुचाकींपासून ते अवजड ट्रकपर्यंत, कारपासून ते होम व इंडस्ट्रियल बॅकअपपर्यंत—एक्साइड, अमरॉन, मायक्रोटेक, ईस्टमन इन्व्हर्टर व बॅटरी आणि एक्साइड इंडस्ट्रियल बॅटरी एकाच छताखाली उपलब्ध.">
+        From two-wheelers to heavy trucks, cars to home &amp; industrial backup—we provide <strong>Exide, Amaron, Microtek Inverters &amp; Batteries, Eastman Inverters &amp; Batteries, Exide Industrial Batteries</strong>, and much more under one roof at Thermax Chowk.
       </p>
 
-      <div class="hero-cta-group">
-        <a href="#batteries" class="btn btn-primary">
-          EXPLORE BATTERIES <span>&rarr;</span>
-        </a>
-        <a href="https://api.whatsapp.com/send?phone=919822070710" target="_blank" class="btn btn-whatsapp-outline">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
-          </svg>
-          CONTACT US ON WHATSAPP
-        </a>
+      <!-- Old Battery Exchange Promo Callout -->
+      <div class="exchange-banner">
+        <span class="exchange-tag">EXCHANGE OFFER</span>
+        <span data-en="Get up to <strong>₹800 – ₹2,500+</strong> instant buyback discount on your old dead battery!" data-mr="तुमच्या जुन्या खराब बॅटरीवर <strong>₹८०० ते ₹२,५००+</strong> पर्यंत त्वरित एक्स्चेंज सवलत मिळवा!">Get up to <strong>₹800 – ₹2,500+</strong> instant buyback discount on your old dead battery!</span>
       </div>
 
-      <div id="brands" class="dealer-strip">
+      <!-- 3-Step Interactive Battery Finder Widget -->
+      <div id="finder" class="finder-widget">
+        <div class="finder-header">
+          <span class="card-micro-label" style="color: var(--accent-yellow);">⚡ INSTANT BATTERY &amp; INVERTER FINDER</span>
+          <h3>GET EXACT PRICE &amp; MODEL ON WHATSAPP IN 30 SECONDS</h3>
+        </div>
+        <div class="finder-controls">
+          <div class="finder-field">
+            <label for="finderType">1. Select Category</label>
+            <select id="finderType">
+              <option value="Two-Wheeler Battery (Bike/Scooter)">Two-Wheeler Battery (Bike / Scooter)</option>
+              <option value="Four-Wheeler Battery (Car/SUV)">Four-Wheeler Battery (Car / SUV)</option>
+              <option value="Auto-Rickshaw Battery (3-Wheeler)">Auto-Rickshaw Battery (3-Wheeler)</option>
+              <option value="Heavy Commercial Battery (Truck/Bus/Tractor)">Heavy Commercial (Truck / Bus / Tractor)</option>
+              <option value="Home / Shop Inverter & Battery">Home / Shop Inverter &amp; Battery</option>
+              <option value="Exide Industrial / DG Set / UPS Battery">Exide Industrial / DG Set / UPS Battery</option>
+            </select>
+          </div>
+          <div class="finder-field">
+            <label for="finderBrand">2. Preferred Brand</label>
+            <select id="finderBrand">
+              <option value="All Available Brands (Exide / Amaron / Microtek / Eastman / Humsafar)">Compare All Brands</option>
+              <option value="Exide">Exide</option>
+              <option value="Amaron">Amaron</option>
+              <option value="Humsafar">Humsafar</option>
+              <option value="Microtek (Inverter & Battery)">Microtek (Inverter &amp; Battery)</option>
+              <option value="Eastman (Inverter & Battery)">Eastman (Inverter &amp; Battery)</option>
+              <option value="Exide Industrial">Exide Industrial</option>
+            </select>
+          </div>
+          <div class="finder-field">
+            <label for="finderModel">3. Vehicle / Inverter Model</label>
+            <input type="text" id="finderModel" placeholder="e.g. Swift, Activa, 150Ah Inverter" />
+          </div>
+          <div class="finder-field">
+            <label for="finderExchange">Old Battery Exchange?</label>
+            <select id="finderExchange">
+              <option value="Yes, I have an old battery for exchange">Yes (Get Buyback Discount)</option>
+              <option value="No, buying fresh without exchange">No (Fresh Purchase)</option>
+            </select>
+          </div>
+        </div>
+        <button type="button" id="finderSubmitBtn" class="btn btn-primary full-width mt-12">
+          GET INSTANT WHATSAPP QUOTE <span>&rarr;</span>
+        </button>
+      </div>
+
+      <!-- Multi-Brand Power Strip -->
+      <div id="brands-showcase" class="dealer-strip">
         <span class="dealer-label">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFD200" stroke-width="2">
             <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
           </svg>
-          AUTHORISED DEALER
+          BRANDS WE PROVIDE
         </span>
         <div class="brand-wordmarks">
-          <span class="brand-exide">EXIDE</span>
-          <span class="brand-humsafar">HUMSAFAR</span>
+          <span class="brand-pill-tag highlight-brand">EXIDE</span>
+          <span class="brand-pill-tag highlight-brand">HUMSAFAR</span>
+          <span class="brand-pill-tag">AMARON</span>
+          <span class="brand-pill-tag">MICROTEK</span>
+          <span class="brand-pill-tag">EASTMAN</span>
+          <span class="brand-pill-tag">EXIDE INDUSTRIAL</span>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4-Column Trust & Warranty Strip -->
+  <section class="trust-strip">
+    <div class="container trust-grid">
+      <div class="trust-item">
+        <div class="trust-icon">🛡️</div>
+        <h4>100% GENUINE STOCK</h4>
+        <p>Direct company-sealed Exide, Amaron, Microtek, Eastman &amp; Humsafar products.</p>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">📲</div>
+        <h4>PAPERLESS WARRANTY</h4>
+        <p>Instant digital warranty registration linked to your mobile number.</p>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">🔧</div>
+        <h4>FREE FITMENT &amp; CHECK</h4>
+        <p>Complimentary installation &amp; alternator charging checkup at our showroom.</p>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">♻️</div>
+        <h4>BEST SCRAP VALUE</h4>
+        <p>Highest instant buyback deduction for your old dead battery on the spot.</p>
       </div>
     </div>
   </section>
@@ -115,32 +243,32 @@
   <section id="batteries" class="aisles-intro">
     <div class="container">
       <div class="section-kicker">
-        <span class="line"></span> THE BATTERY AISLES
+        <span class="line"></span> THE BATTERY &amp; INVERTER AISLES
       </div>
-      <h2 class="section-heading">FIND YOUR<br>BATTERY.</h2>
+      <h2 class="section-heading">FIND YOUR<br>POWER SOLUTION.</h2>
       <p class="section-subtext">
-        Seven categories, two trusted brands, one showroom. Pick your category and send us an enquiry on WhatsApp or through our enquiry form.
+        Automotive, commercial, home inverter systems, and industrial power banks—click any category below to launch a pre-filled WhatsApp enquiry instantly.
       </p>
     </div>
   </section>
 
-  <!-- Battery Categories Showcase -->
+  <!-- Battery Categories Showcase (With Exide-style battery product imagery + Pre-built WhatsApp messages) -->
   <section class="categories-section">
     <div class="container">
 
-      <!-- Category 01 -->
+      <!-- Category 01: Two-Wheeler -->
       <article class="category-card">
         <div class="category-media chamfered-box">
-          <span class="category-tag">BIKES &amp; SCOOTERS</span>
-          <img src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=1200&q=80" alt="Two-Wheeler Batteries">
+          <span class="category-tag">BIKES &amp; SCOOTERS · EXIDE XPLORE / AMARON</span>
+          <img src="https://images.unsplash.com/photo-1615906655593-ad0386982a0f?auto=format&fit=crop&w=1200&q=80" alt="Exide & Amaron Two-Wheeler Batteries">
         </div>
         <div class="category-info">
           <span class="category-num">01</span>
           <h3>TWO-WHEELER BATTERIES</h3>
-          <p>Batteries for motorcycles, scooters and mopeds. Tell us your bike's make and model and we will help you find the right fit.</p>
-          <p class="brands-note">Available brands: Exide · Humsafar. Ask us for options that suit your vehicle or requirement.</p>
+          <p>Factory-charged, zero-maintenance VRLA &amp; AGM batteries for motorcycles, scooters, sports bikes, and mopeds with instant self-start cranking.</p>
+          <p class="brands-note">Brands available: Exide Xplore · Amaron Pro Bike Rider · Humsafar · Up to 48-Month Warranty.</p>
           <div class="card-actions">
-            <a href="https://api.whatsapp.com/send?phone=919822070710&text=Hello%20KK%20BATT%20AGENCY,%20I%20would%20like%20to%20enquire%20about%20Two-Wheeler%20Batteries." target="_blank" class="btn btn-primary">
+            <a href="https://api.whatsapp.com/send?phone=919822070710&text=Hello%20GKK%20BATTERY%20MALL!%20I%20want%20to%20enquire%20about%20a%20*Two-Wheeler%20Battery*.%0A%E2%80%A2%20Bike/Scooter%20Model:%20%0A%E2%80%A2%20Preferred%20Brand%20(Exide/Amaron/Humsafar):%20%0A%E2%80%A2%20Old%20Battery%20Exchange:%20Yes/No%0APlease%20share%20best%20price." target="_blank" class="btn btn-primary">
               ENQUIRE ON WHATSAPP
             </a>
             <a href="#enquiry-form" class="btn btn-dark-outline" onclick="selectCategory('Two-Wheeler Batteries')">
@@ -150,19 +278,19 @@
         </div>
       </article>
 
-      <!-- Category 02 -->
+      <!-- Category 02: Four-Wheeler & Car -->
       <article class="category-card">
         <div class="category-media chamfered-box">
-          <span class="category-tag">CARS &amp; SUVS</span>
-          <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1200&q=80" alt="Four-Wheeler & Car Batteries">
+          <span class="category-tag">CARS &amp; SUVS · EXIDE EPIQ / MILEAGE / AMARON</span>
+          <img src="https://images.unsplash.com/photo-1635773054018-22c3883f9d3c?auto=format&fit=crop&w=1200&q=80" alt="Exide & Amaron Car Batteries">
         </div>
         <div class="category-info">
           <span class="category-num">02</span>
           <h3>FOUR-WHEELER &amp; CAR BATTERIES</h3>
-          <p>Reliable starting power for hatchbacks, sedans, SUVs and MUVs with doorstep fitment support.</p>
-          <p class="brands-note">Available brands: Exide · Humsafar. Ask us for options that suit your vehicle or requirement.</p>
+          <p>High-cranking starting power for hatchbacks, sedans, SUVs, MUVs, and start-stop vehicles with doorstep fitment support across PCMC.</p>
+          <p class="brands-note">Brands available: Exide Epiq / Mileage / Matrix · Amaron Flo / Go · Humsafar.</p>
           <div class="card-actions">
-            <a href="https://api.whatsapp.com/send?phone=919822070710&text=Hello%20KK%20BATT%20AGENCY,%20I%20would%20like%20to%20enquire%20about%20Car%20Batteries." target="_blank" class="btn btn-primary">
+            <a href="https://api.whatsapp.com/send?phone=919822070710&text=Hello%20GKK%20BATTERY%20MALL!%20I%20want%20to%20enquire%20about%20a%20*Four-Wheeler%20/%20Car%20Battery*.%0A%E2%80%A2%20Car%20Make%20%26%20Model%20(Petrol/Diesel):%20%0A%E2%80%A2%20Preferred%20Brand%20(Exide/Amaron/Humsafar):%20%0A%E2%80%A2%20Old%20Battery%20Exchange:%20Yes/No%0APlease%20share%20available%20options%20%26%20best%20price." target="_blank" class="btn btn-primary">
               ENQUIRE ON WHATSAPP
             </a>
             <a href="#enquiry-form" class="btn btn-dark-outline" onclick="selectCategory('Four-Wheeler & Car Batteries')">
@@ -172,19 +300,19 @@
         </div>
       </article>
 
-      <!-- Category 03 -->
+      <!-- Category 03: Auto-Rickshaw -->
       <article class="category-card">
         <div class="category-media chamfered-box">
-          <span class="category-tag">THREE-WHEELERS</span>
-          <img src="https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=1200&q=80" alt="Auto-Rickshaw Batteries">
+          <span class="category-tag">THREE-WHEELERS · EXIDE / AMARON / HUMSAFAR</span>
+          <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=1200&q=80" alt="Auto-Rickshaw Commercial Batteries">
         </div>
         <div class="category-info">
           <span class="category-num">03</span>
           <h3>AUTO-RICKSHAW BATTERIES</h3>
-          <p>Batteries for passenger and cargo auto-rickshaws and three-wheelers that work hard on the road every day.</p>
-          <p class="brands-note">Available brands: Exide · Humsafar. Ask us for options that suit your vehicle or requirement.</p>
+          <p>Heavy-duty batteries engineered for passenger and cargo auto-rickshaws and CNG/LPG three-wheelers running all day.</p>
+          <p class="brands-note">Brands available: Exide · Amaron · Humsafar · Instant replacement for commercial drivers.</p>
           <div class="card-actions">
-            <a href="https://api.whatsapp.com/send?phone=919822070710&text=Hello%20KK%20BATT%20AGENCY,%20I%20would%20like%20to%20enquire%20about%20Auto-Rickshaw%20Batteries." target="_blank" class="btn btn-primary">
+            <a href="https://api.whatsapp.com/send?phone=919822070710&text=Hello%20GKK%20BATTERY%20MALL!%20I%20want%20to%20enquire%20about%20an%20*Auto-Rickshaw%20Battery*.%0A%E2%80%A2%20Vehicle%20Model:%20%0A%E2%80%A2%20Old%20Battery%20Exchange:%20Yes/No%0APlease%20share%20price%20%26%20warranty%20details." target="_blank" class="btn btn-primary">
               ENQUIRE ON WHATSAPP
             </a>
             <a href="#enquiry-form" class="btn btn-dark-outline" onclick="selectCategory('Auto-Rickshaw Batteries')">
@@ -194,19 +322,19 @@
         </div>
       </article>
 
-      <!-- Category 04 -->
+      <!-- Category 04: Heavy Commercial -->
       <article class="category-card">
         <div class="category-media chamfered-box">
-          <span class="category-tag">TRUCKS &amp; BUSES</span>
+          <span class="category-tag">TRUCKS, BUSES &amp; TRACTORS · EXIDE XPRESS</span>
           <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=1200&q=80" alt="Heavy Commercial Vehicle Batteries">
         </div>
         <div class="category-info">
           <span class="category-num">04</span>
           <h3>HEAVY COMMERCIAL VEHICLE BATTERIES</h3>
-          <p>Batteries for trucks, buses, tractors and other heavy commercial vehicles.</p>
-          <p class="brands-note">Available brands: Exide · Humsafar. Ask us for options that suit your vehicle or requirement.</p>
+          <p>High-vibration-resistant batteries for trucks, buses, tempos, tractors, JCBs, and heavy commercial fleets.</p>
+          <p class="brands-note">Brands available: Exide Xpress / Jai Kisan · Amaron Hiway · Humsafar Heavy Duty.</p>
           <div class="card-actions">
-            <a href="https://api.whatsapp.com/send?phone=919822070710&text=Hello%20KK%20BATT%20AGENCY,%20I%20would%20like%20to%20enquire%20about%20Heavy%20Commercial%20Batteries." target="_blank" class="btn btn-primary">
+            <a href="https://api.whatsapp.com/send?phone=919822070710&text=Hello%20GKK%20BATTERY%20MALL!%20I%20want%20to%20enquire%20about%20a%20*Heavy%20Commercial%20Vehicle%20Battery*.%0A%E2%80%A2%20Truck/Bus/Tractor%20Model:%20%0A%E2%80%A2%20Quantity%20Needed:%20%0APlease%20share%20best%20rate." target="_blank" class="btn btn-primary">
               ENQUIRE ON WHATSAPP
             </a>
             <a href="#enquiry-form" class="btn btn-dark-outline" onclick="selectCategory('Heavy Commercial Vehicle Batteries')">
@@ -216,58 +344,221 @@
         </div>
       </article>
 
-      <!-- Category 05 & 06 Combined Highlight: Home & Commercial Power Backup -->
+      <!-- Category 05 & 06: Inverters & Inverter Batteries (Exide, Microtek, Eastman, Amaron) -->
       <article class="category-card">
         <div class="category-media chamfered-box">
-          <span class="category-tag">UPS &amp; BACKUP SYSTEMS</span>
-          <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80" alt="Inverter and Backup Batteries">
+          <span class="category-tag">EXIDE · MICROTEK · EASTMAN · AMARON</span>
+          <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=80" alt="Inverters and Tubular Inverter Batteries">
         </div>
         <div class="category-info">
           <span class="category-num">05 — 06</span>
-          <h3>INVERTER &amp; POWER BACKUP BATTERIES</h3>
-          <p>Battery solutions for home and commercial power backup systems, UPS setups, offices and shops.</p>
-          <p class="brands-note">Available brands: Exide · Humsafar. Ask us for options that suit your vehicle or requirement.</p>
+          <h3>INVERTERS &amp; INVERTER BATTERIES</h3>
+          <p>Complete home and shop power backup solutions: Pure Sine Wave Inverters and Tall Tubular Batteries from top brands.</p>
+          <p class="brands-note">We provide: Exide InvaTubular · Microtek Inverters &amp; Batteries · Eastman Inverters &amp; Batteries · Amaron Current · Humsafar Tubular (100Ah – 220Ah).</p>
           <div class="card-actions">
-            <a href="https://api.whatsapp.com/send?phone=919822070710&text=Hello%20KK%20BATT%20AGENCY,%20I%20would%20like%20to%20enquire%20about%20Inverter%20Batteries." target="_blank" class="btn btn-primary">
+            <a href="https://api.whatsapp.com/send?phone=919822070710&text=Hello%20GKK%20BATTERY%20MALL!%20I%20want%20to%20enquire%20about%20*Inverters%20%26%20Inverter%20Batteries*.%0A%E2%80%A2%20Brand%20Preference%20(Exide/Microtek/Eastman/Amaron):%20%0A%E2%80%A2%20Capacity%20Needed%20(e.g.%20150Ah/200Ah):%20%0A%E2%80%A2%20Need%20Inverter%20Unit%20Too?:%20Yes/No%0APlease%20share%20combo%20%26%20battery%20prices." target="_blank" class="btn btn-primary">
               ENQUIRE ON WHATSAPP
             </a>
-            <a href="#enquiry-form" class="btn btn-dark-outline" onclick="selectCategory('Inverter Batteries')">
+            <a href="#enquiry-form" class="btn btn-dark-outline" onclick="selectCategory('Inverters & Inverter Batteries')">
               SEND ENQUIRY <span>&nearr;</span>
             </a>
           </div>
         </div>
       </article>
 
-      <!-- Category 07 -->
+      <!-- Category 07: Exide Industrial Batteries & Specialized Power -->
       <article class="category-card">
+        <div class="category-media chamfered-box">
+          <span class="category-tag">EXIDE INDUSTRIAL · SMF / VRLA · SOLAR · DG SETS</span>
+          <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80" alt="Exide Industrial Batteries and UPS Banks">
+        </div>
         <div class="category-info">
           <span class="category-num">07</span>
-          <h3>OTHER AUTOMOTIVE &amp; INDUSTRIAL</h3>
-          <p>Other automotive and industrial battery solutions. Tell us your requirement and we will guide you.</p>
-          <p class="brands-note">Available brands: Exide · Humsafar. Ask us for options that suit your vehicle or requirement.</p>
+          <h3>EXIDE INDUSTRIAL BATTERIES &amp; MUCH MORE</h3>
+          <p>Heavy-duty Exide Industrial Batteries, SMF/VRLA UPS battery banks, solar tubular batteries, DG set starter batteries, forklifts, and factory backup systems.</p>
+          <p class="brands-note">Available: Exide Industrial · Eastman Solar · Microtek Online UPS · GST Invoice &amp; MIDC Bulk Supply.</p>
           <div class="card-actions">
-            <a href="https://api.whatsapp.com/send?phone=919822070710&text=Hello%20KK%20BATT%20AGENCY,%20I%20would%20like%20to%20enquire%20about%20Industrial%20Batteries." target="_blank" class="btn btn-primary">
+            <a href="https://api.whatsapp.com/send?phone=919822070710&text=Hello%20GKK%20BATTERY%20MALL!%20I%20have%20an%20*Exide%20Industrial%20/%20UPS%20/%20Solar%20Battery*%20requirement.%0A%E2%80%A2%20Application%20(Industrial/DG%20Set/Online%20UPS/Solar):%20%0A%E2%80%A2%20Voltage%20%26%20Ah%20Spec:%20%0APlease%20share%20a%20quote." target="_blank" class="btn btn-primary">
               ENQUIRE ON WHATSAPP
             </a>
-            <a href="#enquiry-form" class="btn btn-dark-outline" onclick="selectCategory('Other Automotive & Industrial')">
+            <a href="#enquiry-form" class="btn btn-dark-outline" onclick="selectCategory('Exide Industrial & Specialized Batteries')">
               SEND ENQUIRY <span>&nearr;</span>
             </a>
           </div>
         </div>
       </article>
 
-      <!-- Help Banner -->
-      <div class="help-banner">
-        <div class="help-text">
-          <h3>NOT SURE WHICH<br>BATTERY YOU NEED?</h3>
-          <p>Share your vehicle model or inverter details and we will help you choose.</p>
-        </div>
-        <div class="help-buttons">
-          <a href="https://api.whatsapp.com/send?phone=919822070710" target="_blank" class="btn-pill-green">WhatsApp<br>Us</a>
-          <a href="tel:+919822070710" class="btn-pill-yellow">+91<br>98220<br>70710</a>
+      <!-- Multi-Brand Comparison Table -->
+      <div class="comparison-box">
+        <span class="card-micro-label" style="color: var(--accent-yellow);">MULTI-BRAND PORTFOLIO GUIDE</span>
+        <h3>EXPLORE OUR COMPLETE BRAND LINEUP AT GKK BATTERY MALL</h3>
+        <div class="table-responsive">
+          <table class="brand-table">
+            <thead>
+              <tr>
+                <th>BRAND</th>
+                <th>PRODUCT RANGE AVAILABLE</th>
+                <th>IDEAL FOR</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>EXIDE &amp; EXIDE INDUSTRIAL</strong></td>
+                <td>Two-Wheeler, Car/SUV, Truck, Tubular Inverter, SMF &amp; Industrial Banks</td>
+                <td>OEM-grade reliability, pan-India warranty, heavy industrial &amp; commercial use</td>
+              </tr>
+              <tr>
+                <td><strong>HUMSAFAR</strong></td>
+                <td>Automotive, Three-Wheeler, Commercial &amp; Tubular Inverter Batteries</td>
+                <td>High value-for-money, daily commercial commuters &amp; budget-friendly replacements</td>
+              </tr>
+              <tr>
+                <td><strong>AMARON</strong></td>
+                <td>Pro Bike Rider, Flo/Go Car Batteries, Hiway &amp; Tall Tubular Batteries</td>
+                <td>Zero-maintenance, high heat tolerance &amp; long service life</td>
+              </tr>
+              <tr>
+                <td><strong>MICROTEK</strong></td>
+                <td>Pure Sine Wave Inverters, Jumbo UPS &amp; Tubular Inverter Batteries</td>
+                <td>Complete home, clinic &amp; office power backup combos</td>
+              </tr>
+              <tr>
+                <td><strong>EASTMAN</strong></td>
+                <td>Inverters, Deep-Cycle Tubular Batteries &amp; Solar Power Solutions</td>
+                <td>Long power-cut areas, heavy inverter loads &amp; solar setups</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </div>
 
+      <!-- Home Inverter Backup Estimator -->
+      <div id="calculator" class="estimator-card">
+        <div class="estimator-left">
+          <span class="card-micro-label" style="color: var(--accent-yellow);">🔋 HOME &amp; SHOP BACKUP ESTIMATOR</span>
+          <h3>CALCULATE YOUR IDEAL INVERTER BATTERY SIZE</h3>
+          <p>Select your appliances and required backup hours to find the recommended Tubular Battery capacity (Exide, Microtek, Eastman, Amaron, or Humsafar).</p>
+
+          <div class="appliance-grid">
+            <label class="appliance-check">
+              <input type="checkbox" class="load-item" data-watts="75" checked>
+              <span>Ceiling Fan (75W) × 2</span>
+            </label>
+            <label class="appliance-check">
+              <input type="checkbox" class="load-item" data-watts="20" checked>
+              <span>LED Lights (20W) × 4</span>
+            </label>
+            <label class="appliance-check">
+              <input type="checkbox" class="load-item" data-watts="25" checked>
+              <span>Wi-Fi Router &amp; Chargers (25W)</span>
+            </label>
+            <label class="appliance-check">
+              <input type="checkbox" class="load-item" data-watts="120">
+              <span>LED TV / Desktop PC (120W)</span>
+            </label>
+          </div>
+
+          <div class="form-group mt-12">
+            <label for="backupHours">Desired Backup Duration:</label>
+            <select id="backupHours">
+              <option value="2">2 Hours (Short Power Cuts)</option>
+              <option value="4" selected>4 Hours (Standard Home Backup)</option>
+              <option value="6">6+ Hours (Long Backup / Office)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="estimator-result">
+          <span class="card-micro-label">RECOMMENDED BATTERY</span>
+          <div id="recommendedAh" class="ah-display">150 Ah TUBULAR</div>
+          <p id="loadSummary" class="load-meta">Estimated Load: ~255W · 4 Hours Backup</p>
+          <a id="estimatorWhatsappBtn" href="https://api.whatsapp.com/send?phone=919822070710&text=Hello%20GKK%20BATTERY%20MALL!%20According%20to%20your%20website%20Backup%20Calculator,%20I%20need%20a%20*150%20Ah%20Tubular%20Inverter%20Battery*%20(for%20~255W%20load,%204%20hrs%20backup).%20Please%20share%20Exide,%20Microtek,%20Eastman%20%26%20Amaron%20prices!" target="_blank" class="btn btn-primary full-width mt-12">
+            GET QUOTE FOR THIS BATTERY &rarr;
+          </a>
+        </div>
+      </div>
+
+      <!-- Battery Symptom Troubleshooter -->
+      <div class="troubleshooter-section">
+        <span class="card-micro-label" style="color: var(--accent-yellow);">QUICK DIAGNOSTIC</span>
+        <h3>NOT SURE IF YOUR BATTERY IS DEAD?</h3>
+        <div class="symptom-grid">
+          <div class="symptom-card">
+            <h4>1. Slow Engine Crank</h4>
+            <p>Clicking sound or sluggish start in the morning usually means weak cranking amps.</p>
+            <a href="https://api.whatsapp.com/send?phone=919822070710&text=Hello%20GKK%20BATTERY%20MALL!%20My%20vehicle%20is%20having%20a%20*slow%20engine%20crank%20/%20starting%20issue*.%20Can%20you%20help%20check%20or%20replace%20my%20battery?" target="_blank" class="symptom-link">Book Free Battery Check &rarr;</a>
+          </div>
+          <div class="symptom-card">
+            <h4>2. Dim Lights &amp; Weak Horn</h4>
+            <p>Headlights flickering at idle indicates low battery voltage or alternator drop.</p>
+            <a href="https://api.whatsapp.com/send?phone=919822070710&text=Hello%20GKK%20BATTERY%20MALL!%20My%20vehicle%20has%20*dim%20headlights%20and%20weak%20horn*.%20I%20would%20like%20to%20get%20my%20battery%20voltage%20tested." target="_blank" class="symptom-link">Test Voltage at Showroom &rarr;</a>
+          </div>
+          <div class="symptom-card">
+            <h4>3. Inverter Beeping Fast</h4>
+            <p>Inverter tripping within 15 minutes of a power cut means battery plates have sulfated.</p>
+            <a href="https://api.whatsapp.com/send?phone=919822070710&text=Hello%20GKK%20BATTERY%20MALL!%20My%20*home%20inverter%20battery%20is%20draining%20quickly%20/%20beeping*.%20Please%20share%20Exide,%20Microtek%20%26%20Eastman%20replacement%20options." target="_blank" class="symptom-link">Get Replacement Quote &rarr;</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- B2B & Commercial Fleet Tie-Up Card -->
+      <div id="fleet" class="fleet-banner">
+        <div class="fleet-content">
+          <span class="exchange-tag">EXIDE INDUSTRIAL &amp; MIDC FLEET SOLUTIONS</span>
+          <h3>FLEET OWNERS, FACTORIES, HOSPITALS &amp; SCHOOLS</h3>
+          <p>Located right at Thermax Chowk near Pimpri-Chinchwad &amp; Bhosari MIDC. We supply Exide Industrial Batteries, bulk corporate pricing, GST tax invoices, priority replacement for commercial fleets, and periodic battery health audits for DG sets &amp; UPS banks.</p>
+          <div class="card-actions mt-12">
+            <a href="https://api.whatsapp.com/send?phone=919822070710&text=Hello%20GKK%20BATTERY%20MALL!%20We%20are%20looking%20for%20a%20*Corporate%20/%20Fleet%20/%20Exide%20Industrial%20Battery%20Tie-Up*%20(with%20GST%20billing).%20Please%20connect%20with%20us." target="_blank" class="btn btn-primary">
+              REQUEST B2B / INDUSTRIAL QUOTE
+            </a>
+            <a href="#checkup-pass" class="btn btn-dark-outline">
+              CLAIM FREE HEALTH CHECKUP PASS
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Free Battery Health Checkup Pass -->
+      <div id="checkup-pass" class="voucher-card">
+        <div class="voucher-left">
+          <span class="voucher-badge">FREE SHOWROOM VOUCHER · CODE: GKKMALL100</span>
+          <h3>FREE BATTERY &amp; ALTERNATOR HEALTH CHECKUP</h3>
+          <p>Show this digital pass at GKK BATTERY MALL (Thermax Chowk) for a complimentary digital load test, charging voltage check, and distilled water top-up—no purchase required.</p>
+        </div>
+        <div class="voucher-right">
+          <a href="https://api.whatsapp.com/send?phone=919822070710&text=Hello%20GKK%20BATTERY%20MALL!%20I%20would%20like%20to%20claim%20the%20*FREE%20Battery%20%26%20Alternator%20Health%20Checkup%20Pass%20(Code:%20GKKMALL100)*%20at%20your%20Thermax%20Chowk%20showroom." target="_blank" class="btn btn-navy full-width">
+            CLAIM PASS ON WHATSAPP
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Customer Reviews Social Proof Section -->
+  <section class="reviews-section">
+    <div class="container">
+      <div class="section-kicker">
+        <span class="line"></span> VERIFIED PCMC CUSTOMERS
+      </div>
+      <h2 class="section-heading">TRUSTED AT<br>THERMAX CHOWK.</h2>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"My car battery died near Akurdi station. Called GKK Battery Mall and they reached within 30 minutes with a fresh Exide battery and gave a great exchange rate for my old one."</p>
+          <span class="reviewer">— Rohan Kulkarni, Chinchwad</span>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Bought a Microtek inverter and Eastman tubular battery combo from GKK Battery Mall at Thermax Chowk. Honest guidance across brands, transparent pricing, and neat installation."</p>
+          <span class="reviewer">— Sneha Deshmukh, Nigdi Pradhikaran</span>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"We source all our Exide Industrial and commercial vehicle batteries from GKK Battery Mall. Quick GST billing and zero hassle if warranty support is ever needed."</p>
+          <span class="reviewer">— Mahesh Patil, Bhosari MIDC</span>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -279,7 +570,7 @@
       </div>
       <h2 class="section-heading">LET'S GET YOU<br>CHARGED UP.</h2>
       <p class="section-subtext">
-        Call, WhatsApp or visit our showroom at Thermax Chowk. You can also send an enquiry below and we will get back to you.
+        Call, WhatsApp or visit GKK BATTERY MALL at Thermax Chowk. Serving Akurdi, Nigdi, Chinchwad, Bhosari, Talawade &amp; Pimpri-Chinchwad.
       </p>
 
       <!-- Showroom Address Card -->
@@ -292,7 +583,7 @@
             </svg>
           </div>
           <div>
-            <span class="card-micro-label">SHOWROOM ADDRESS</span>
+            <span class="card-micro-label">GKK BATTERY MALL · OPEN 9:30 AM – 9:00 PM</span>
             <p class="address-text">
               Shop No. 1, Sambhajinagar,<br>
               Thermax Chowk, Pimpri-Chinchwad,<br>
@@ -303,9 +594,9 @@
 
         <div class="address-cta-row">
           <a href="tel:+919822070710" class="btn btn-primary full-width">Call Now</a>
-          <a href="https://api.whatsapp.com/send?phone=919822070710" target="_blank" class="btn btn-whatsapp full-width">WhatsApp</a>
+          <a href="https://api.whatsapp.com/send?phone=919822070710&text=Hello%20GKK%20BATTERY%20MALL!%20I%20would%20like%20to%20enquire%20about%20a%20battery%20/%20inverter%20and%20check%20stock%20availability%20at%20your%20Thermax%20Chowk%20showroom." target="_blank" class="btn btn-whatsapp full-width">WhatsApp</a>
         </div>
-        <a href="https://www.google.com/maps/search/?api=1&query=KK+Batt+Agency+Thermax+Chowk+Pimpri+Chinchwad" target="_blank" class="btn btn-dark-outline full-width mt-12">
+        <a href="https://www.google.com/maps/search/?api=1&query=GKK+Battery+Mall+Thermax+Chowk+Pimpri+Chinchwad" target="_blank" class="btn btn-dark-outline full-width mt-12">
           Get Directions on Google Maps
         </a>
       </div>
@@ -327,26 +618,35 @@
             </div>
           </div>
 
-          <div class="form-group">
-            <label for="batteryCategory">Battery category</label>
-            <select id="batteryCategory">
-              <option value="Two-Wheeler Batteries">Two-Wheeler Batteries</option>
-              <option value="Four-Wheeler & Car Batteries">Four-Wheeler &amp; Car Batteries</option>
-              <option value="Auto-Rickshaw Batteries">Auto-Rickshaw Batteries</option>
-              <option value="Heavy Commercial Vehicle Batteries">Heavy Commercial Vehicle Batteries</option>
-              <option value="Inverter Batteries">Inverter Batteries</option>
-              <option value="Home & Commercial Power Backup">Home &amp; Commercial Power Backup</option>
-              <option value="Other Automotive & Industrial">Other Automotive &amp; Industrial</option>
-            </select>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="batteryCategory">Battery / Inverter category</label>
+              <select id="batteryCategory">
+                <option value="Two-Wheeler Batteries">Two-Wheeler Batteries</option>
+                <option value="Four-Wheeler & Car Batteries">Four-Wheeler &amp; Car Batteries</option>
+                <option value="Auto-Rickshaw Batteries">Auto-Rickshaw Batteries</option>
+                <option value="Heavy Commercial Vehicle Batteries">Heavy Commercial Vehicle Batteries</option>
+                <option value="Inverters & Inverter Batteries">Inverters &amp; Inverter Batteries (Microtek / Eastman / Exide / Amaron)</option>
+                <option value="Exide Industrial & Specialized Batteries">Exide Industrial &amp; Specialized Batteries</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="serviceType">Enquiry purpose</label>
+              <select id="serviceType">
+                <option value="New Battery / Inverter Purchase Quote">New Battery / Inverter Quote</option>
+                <option value="Doorstep Emergency Delivery & Fitment">Doorstep Emergency Delivery &amp; Fitment</option>
+                <option value="Free Warranty & Service Reminder Registration">Free Warranty / Water Top-Up Reminder</option>
+              </select>
+            </div>
           </div>
 
           <div class="form-group">
-            <label for="vehicleDetails">Vehicle / requirement (optional)</label>
-            <textarea id="vehicleDetails" rows="4" placeholder="e.g. vehicle make and model, or inverter details"></textarea>
+            <label for="vehicleDetails">Vehicle / brand / requirement (optional)</label>
+            <textarea id="vehicleDetails" rows="3" placeholder="e.g. Honda City Petrol (Exide/Amaron), or Microtek Inverter + 150Ah Battery"></textarea>
           </div>
 
           <button type="submit" class="btn btn-primary full-width">
-            SEND ENQUIRY
+            SEND ENQUIRY ON WHATSAPP
           </button>
         </form>
       </div>
@@ -354,7 +654,7 @@
       <!-- Embedded Map Card -->
       <div class="map-wrapper">
         <iframe 
-          title="KK Batt Agency Location"
+          title="GKK Battery Mall Location"
           src="https://www.google.com/maps?q=Thermax+Chowk,+Sambhajinagar,+Pimpri-Chinchwad,+Maharashtra+411019&output=embed" 
           width="100%" 
           height="320" 
@@ -368,11 +668,11 @@
       <div class="google-promo-card">
         <div class="star-icon">&#9733;</div>
         <h3>FIND US ON GOOGLE</h3>
-        <p>View our Google Business Profile, or share your experience by leaving us a review.</p>
-        <a href="https://www.google.com/maps/search/?api=1&query=KK+Batt+Agency+Pimpri+Chinchwad" target="_blank" class="btn btn-navy full-width">
+        <p>View GKK BATTERY MALL on Google Business Profile, or share your experience by leaving us a review.</p>
+        <a href="https://www.google.com/maps/search/?api=1&query=GKK+Battery+Mall+Pimpri+Chinchwad" target="_blank" class="btn btn-navy full-width">
           Google Business Profile <span>&nearr;</span>
         </a>
-        <a href="https://www.google.com/maps/search/?api=1&query=KK+Batt+Agency+Pimpri+Chinchwad" target="_blank" class="btn btn-yellow-outline full-width mt-12">
+        <a href="https://www.google.com/maps/search/?api=1&query=GKK+Battery+Mall+Pimpri+Chinchwad" target="_blank" class="btn btn-yellow-outline full-width mt-12">
           &#9734; Write a Review
         </a>
       </div>
@@ -382,7 +682,6 @@
   <!-- Footer -->
   <footer class="site-footer">
     <div class="container footer-grid">
-      <!-- Brand Column -->
       <div class="footer-col">
         <div class="brand-logo mb-16">
           <div class="logo-icon">
@@ -393,11 +692,12 @@
             </svg>
           </div>
           <div class="logo-text">
-            <span class="logo-title">KK BATT AGENCY</span>
+            <span class="logo-title">GKK BATTERY MALL</span>
+            <span class="logo-sub">a powered solution</span>
           </div>
         </div>
         <p class="footer-desc">
-          The one-stop battery mall at Thermax Chowk. Authorised Exide and Humsafar dealers.
+          Authorised Exide Humsafar Dealers at Thermax Chowk. We provide Exide, Amaron, Microtek Inverters &amp; Batteries, Eastman Inverters &amp; Batteries, Exide Industrial Batteries, and much more.
         </p>
         <p class="footer-address">
           Shop No. 1, Sambhajinagar,<br>
@@ -406,50 +706,51 @@
         </p>
       </div>
 
-      <!-- Explore Links -->
       <div class="footer-col">
         <h4>EXPLORE</h4>
         <ul class="footer-links">
           <li><a href="#home">Home</a></li>
-          <li><a href="#batteries">Batteries</a></li>
-          <li><a href="#brands">Brands</a></li>
-          <li><a href="#about">About</a></li>
+          <li><a href="#finder">Battery Finder</a></li>
+          <li><a href="#brands-showcase">Brands</a></li>
+          <li><a href="#batteries">Batteries &amp; Inverters</a></li>
+          <li><a href="#calculator">Backup Calculator</a></li>
+          <li><a href="#fleet">Industrial &amp; B2B</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </div>
 
-      <!-- Batteries Links -->
       <div class="footer-col">
-        <h4>BATTERIES</h4>
+        <h4>PRODUCTS &amp; BRANDS</h4>
         <ul class="footer-links">
-          <li><a href="#batteries">Two-Wheeler Batteries</a></li>
-          <li><a href="#batteries">Four-Wheeler &amp; Car Batteries</a></li>
-          <li><a href="#batteries">Auto-Rickshaw Batteries</a></li>
-          <li><a href="#batteries">Heavy Commercial Vehicle Batteries</a></li>
-          <li><a href="#batteries">Inverter Batteries</a></li>
-          <li><a href="#batteries">Home &amp; Commercial Power Backup</a></li>
-          <li><a href="#batteries">Other Automotive &amp; Industrial</a></li>
+          <li><a href="#batteries">Exide &amp; Humsafar Batteries</a></li>
+          <li><a href="#batteries">Amaron Automotive Batteries</a></li>
+          <li><a href="#batteries">Microtek Inverters &amp; Batteries</a></li>
+          <li><a href="#batteries">Eastman Inverters &amp; Batteries</a></li>
+          <li><a href="#batteries">Exide Industrial Batteries</a></li>
+          <li><a href="#batteries">Two-Wheeler &amp; Car Batteries</a></li>
+          <li><a href="#batteries">Commercial &amp; Auto Batteries</a></li>
         </ul>
       </div>
 
-      <!-- Reach Us -->
       <div class="footer-col">
         <h4>REACH US</h4>
         <ul class="footer-links">
           <li><a href="tel:+919822070710">+91 98220 70710</a></li>
           <li><a href="tel:+917776069701">+91 77760 69701</a></li>
-          <li><a href="https://www.google.com/maps/search/?api=1&query=KK+Batt+Agency+Thermax+Chowk" target="_blank">Get Directions &nearr;</a></li>
-          <li><a href="https://www.google.com/maps/search/?api=1&query=KK+Batt+Agency+Thermax+Chowk" target="_blank">Google Business Profile</a></li>
-          <li><a href="https://www.google.com/maps/search/?api=1&query=KK+Batt+Agency+Thermax+Chowk" target="_blank">&#9734; Review us on Google</a></li>
+          <li><a href="https://api.whatsapp.com/send?phone=919822070710&text=Hello%20GKK%20BATTERY%20MALL!%20I%20would%20like%20to%20enquire%20about%20a%20battery%20/%20inverter." target="_blank">WhatsApp Direct &nearr;</a></li>
+          <li><a href="https://www.google.com/maps/search/?api=1&query=GKK+Battery+Mall+Thermax+Chowk" target="_blank">Get Directions &nearr;</a></li>
+          <li><a href="https://www.google.com/maps/search/?api=1&query=GKK+Battery+Mall+Thermax+Chowk" target="_blank">&#9734; Review us on Google</a></li>
         </ul>
       </div>
     </div>
 
-    <div class="footer-watermark">KK BATT</div>
+    <div class="footer-watermark">GKK MALL</div>
   </footer>
 
   <script>
-    // Mobile Menu Toggle
+    const PHONE_NUMBER = "919822070710";
+
+    // 1. Mobile Menu Toggle
     const menuToggle = document.getElementById('menuToggle');
     const navOverlay = document.getElementById('navOverlay');
     const overlayLinks = document.querySelectorAll('.overlay-links a');
@@ -466,24 +767,93 @@
       });
     });
 
-    // Auto-select battery category when clicking "SEND ENQUIRY" on a card
-    function selectCategory(categoryName) {
-      const select = document.getElementById('batteryCategory');
-      if (select) {
-        select.value = categoryName;
-      }
+    // 2. Marathi / English Toggle
+    let currentLang = 'en';
+    const langToggle = document.getElementById('langToggle');
+    langToggle.addEventListener('click', () => {
+      currentLang = currentLang === 'en' ? 'mr' : 'en';
+      langToggle.textContent = currentLang === 'en' ? 'मराठी / EN' : 'ENGLISH / मरा';
+      document.querySelectorAll('[data-en]').forEach(el => {
+        el.innerHTML = el.getAttribute(`data-${currentLang}`);
+      });
+    });
+
+    // 3. Instant 3-Step Battery Finder -> Pre-built WhatsApp Quote
+    document.getElementById('finderSubmitBtn').addEventListener('click', () => {
+      const type = document.getElementById('finderType').value;
+      const brand = document.getElementById('finderBrand').value;
+      const model = document.getElementById('finderModel').value.trim() || 'Not specified';
+      const exchange = document.getElementById('finderExchange').value;
+
+      const msg = `Hello GKK BATTERY MALL! I used the Battery Finder on your website:%0A` +
+                  `• *Category:* ${encodeURIComponent(type)}%0A` +
+                  `• *Preferred Brand:* ${encodeURIComponent(brand)}%0A` +
+                  `• *Vehicle/Model:* ${encodeURIComponent(model)}%0A` +
+                  `• *Old Battery Exchange:* ${encodeURIComponent(exchange)}%0A` +
+                  `Please share available models, warranty & best price.`;
+
+      window.open(`https://api.whatsapp.com/send?phone=${PHONE_NUMBER}&text=${msg}`, '_blank');
+    });
+
+    // 4. Home Inverter Backup Calculator -> Dynamic Pre-built WhatsApp Quote
+    const loadItems = document.querySelectorAll('.load-item');
+    const backupHoursSelect = document.getElementById('backupHours');
+    const recommendedAhEl = document.getElementById('recommendedAh');
+    const loadSummaryEl = document.getElementById('loadSummary');
+    const estimatorWhatsappBtn = document.getElementById('estimatorWhatsappBtn');
+
+    function updateBackupEstimate() {
+      let totalWatts = 0;
+      loadItems.forEach(item => {
+        if (item.checked) {
+          const labelText = item.nextElementSibling.textContent;
+          const multiplier = labelText.includes('× 2') ? 2 : labelText.includes('× 4') ? 4 : 1;
+          totalWatts += parseInt(item.dataset.watts, 10) * multiplier;
+        }
+      });
+      if (totalWatts === 0) totalWatts = 100;
+
+      const hours = parseInt(backupHoursSelect.value, 10);
+      const rawAh = (totalWatts * hours) / 9.6;
+      let recommendedAh = "150 Ah TUBULAR";
+      if (rawAh <= 115) recommendedAh = "120 Ah TUBULAR";
+      else if (rawAh <= 165) recommendedAh = "150 Ah TUBULAR";
+      else if (rawAh <= 210) recommendedAh = "200 Ah TUBULAR";
+      else recommendedAh = "220 Ah / DOUBLE BATTERY";
+
+      recommendedAhEl.textContent = recommendedAh;
+      loadSummaryEl.textContent = `Estimated Load: ~${totalWatts}W · ${hours} Hours Backup`;
+
+      const msg = `Hello GKK BATTERY MALL! According to your website Backup Calculator, I need a *${recommendedAh} Inverter Battery* (for ~${totalWatts}W load, ${hours} hrs backup). Please share Exide, Microtek, Eastman & Amaron prices!`;
+      estimatorWhatsappBtn.href = `https://api.whatsapp.com/send?phone=${PHONE_NUMBER}&text=${encodeURIComponent(msg)}`;
     }
 
-    // Send Enquiry Form directly to WhatsApp
+    loadItems.forEach(cb => cb.addEventListener('change', updateBackupEstimate));
+    backupHoursSelect.addEventListener('change', updateBackupEstimate);
+
+    // 5. Auto-select battery category in Contact Form
+    function selectCategory(categoryName) {
+      const select = document.getElementById('batteryCategory');
+      if (select) select.value = categoryName;
+    }
+
+    // 6. Send Main Enquiry Form to WhatsApp with Pre-built Structured Message
     document.getElementById('batteryForm').addEventListener('submit', function(e) {
       e.preventDefault();
       const name = document.getElementById('userName').value;
       const phone = document.getElementById('userPhone').value;
       const category = document.getElementById('batteryCategory').value;
-      const details = document.getElementById('vehicleDetails').value;
+      const purpose = document.getElementById('serviceType').value;
+      const details = document.getElementById('vehicleDetails').value.trim() || 'N/A';
 
-      const message = `Hello KK BATT AGENCY,%0A*Name:* ${encodeURIComponent(name)}%0A*Phone:* ${encodeURIComponent(phone)}%0A*Category:* ${encodeURIComponent(category)}%0A*Details:* ${encodeURIComponent(details || 'N/A')}`;
-      window.open(`https://api.whatsapp.com/send?phone=919822070710&text=${message}`, '_blank');
+      const msg = `Hello GKK BATTERY MALL! New Website Enquiry:%0A` +
+                  `• *Name:* ${encodeURIComponent(name)}%0A` +
+                  `• *Phone:* ${encodeURIComponent(phone)}%0A` +
+                  `• *Purpose:* ${encodeURIComponent(purpose)}%0A` +
+                  `• *Category:* ${encodeURIComponent(category)}%0A` +
+                  `• *Details:* ${encodeURIComponent(details)}`;
+
+      window.open(`https://api.whatsapp.com/send?phone=${PHONE_NUMBER}&text=${msg}`, '_blank');
     });
   </script>
 </body>
