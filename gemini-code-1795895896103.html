@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KK BATT AGENCY — Powering Every Journey</title>
+  <!-- Google Fonts: Anton / Oswald for heavy condensed headings, Plus Jakarta Sans for clean UI -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://api.whatsapp.com/send?phone=919822070710&text=Hello%20KK%20BATT%20AGENCY,%20I%20would%20like%20to%20enquire%20about%20a%20battery." 
+     target="_blank" 
+     class="floating-whatsapp" 
+     aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 32 32" width="28" height="28" fill="#ffffff">
+      <path d="M16.004 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.256.59 4.46 1.71 6.404L3.2 28.8l6.564-1.72a12.74 12.74 0 0 0 6.24 1.624h.006c7.058 0 12.796-5.74 12.796-12.8 0-3.42-1.332-6.636-3.75-9.054A12.716 12.716 0 0 0 16.004 3.2zm7.486 18.234c-.314.884-1.824 1.69-2.52 1.794-.646.096-1.464.136-2.362-.15-.544-.172-1.242-.402-2.136-.788-3.758-1.622-6.212-5.406-6.4-5.656-.186-.25-1.528-2.032-1.528-3.876 0-1.844.966-2.75 1.308-3.124.344-.374.75-.468 1-.468.25 0 .5.002.718.014.23.012.538-.088.842.642.312.75 1.062 2.592 1.156 2.78.094.188.156.406.032.656-.126.25-.188.406-.376.624-.188.218-.394.488-.562.656-.188.188-.384.39-.164.766.218.374.97 1.602 2.084 2.596 1.432 1.276 2.638 1.672 3.012 1.86.374.188.594.156.812-.094.218-.25.936-1.094 1.186-1.468.25-.374.5-.312.844-.188.344.126 2.186 1.032 2.56 1.218.374.188.624.282.718.438.094.156.094.906-.22 1.79z"/>
+    </svg>
+  </a>
+
+  <!-- Header / Navbar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo">
+        <div class="logo-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0A101D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="7" width="16" height="12" rx="2" ry="2"></rect>
+            <line x1="22" y1="11" x2="22" y2="15"></line>
+            <polyline points="11 10 9 13 13 13 11 16"></polyline>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-title">KK BATT</span>
+          <span class="logo-sub">A G E N C Y</span>
+        </div>
+      </a>
+
+      <div class="nav-actions">
+        <a href="tel:+919822070710" class="phone-pill">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span>+91 98220 70710</span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+          <span class="hamburger-icon"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Full-Screen Overlay Menu -->
+  <div class="nav-overlay" id="navOverlay">
+    <div class="container overlay-content">
+      <ul class="overlay-links">
+        <li><a href="#home" class="active-link"><span>HOME</span> <small>01</small></a></li>
+        <li><a href="#batteries"><span>BATTERIES</span> <small>02</small></a></li>
+        <li><a href="#brands"><span>BRANDS</span> <small>03</small></a></li>
+        <li><a href="#about"><span>ABOUT</span> <small>04</small></a></li>
+        <li><a href="#contact"><span>CONTACT</span> <small>05</small></a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-section grid-bg">
+    <div class="container">
+      <div class="status-badge">
+        <span class="dot"></span> AUTHORISED EXIDE &amp; HUMSAFAR DEALER
+      </div>
+
+      <h1 class="hero-title">
+        POWERING<br>
+        EVERY<br>
+        JOURNEY.
+      </h1>
+
+      <h2 class="hero-subtitle">YOUR ONE-STOP DESTINATION FOR EVERY BATTERY NEED.</h2>
+      <p class="hero-desc">
+        From two-wheelers to heavy trucks, cars to home inverters, find every type of battery under one roof at KK BATT AGENCY.
+      </p>
+
+      <div class="hero-cta-group">
+        <a href="#batteries" class="btn btn-primary">
+          EXPLORE BATTERIES <span>&rarr;</span>
+        </a>
+        <a href="https://api.whatsapp.com/send?phone=919822070710" target="_blank" class="btn btn-whatsapp-outline">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+          </svg>
+          CONTACT US ON WHATSAPP
+        </a>
+      </div>
+
+      <div id="brands" class="dealer-strip">
+        <span class="dealer-label">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFD200" stroke-width="2">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+          AUTHORISED DEALER
+        </span>
+        <div class="brand-wordmarks">
+          <span class="brand-exide">EXIDE</span>
+          <span class="brand-humsafar">HUMSAFAR</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Battery Aisles Header -->
+  <section id="batteries" class="aisles-intro">
+    <div class="container">
+      <div class="section-kicker">
+        <span class="line"></span> THE BATTERY AISLES
+      </div>
+      <h2 class="section-heading">FIND YOUR<br>BATTERY.</h2>
+      <p class="section-subtext">
+        Seven categories, two trusted brands, one showroom. Pick your category and send us an enquiry on WhatsApp or through our enquiry form.
+      </p>
+    </div>
+  </section>
+
+  <!-- Battery Categories Showcase -->
+  <section class="categories-section">
+    <div class="container">
+
+      <!-- Category 01 -->
+      <article class="category-card">
+        <div class="category-media chamfered-box">
+          <span class="category-tag">BIKES &amp; SCOOTERS</span>
+          <img src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=1200&q=80" alt="Two-Wheeler Batteries">
+        </div>
+        <div class="category-info">
+          <span class="category-num">01</span>
+          <h3>TWO-WHEELER BATTERIES</h3>
+          <p>Batteries for motorcycles, scooters and mopeds. Tell us your bike's make and model and we will help you find the right fit.</p>
+          <p class="brands-note">Available brands: Exide · Humsafar. Ask us for options that suit your vehicle or requirement.</p>
+          <div class="card-actions">
+            <a href="https://api.whatsapp.com/send?phone=919822070710&text=Hello%20KK%20BATT%20AGENCY,%20I%20would%20like%20to%20enquire%20about%20Two-Wheeler%20Batteries." target="_blank" class="btn btn-primary">
+              ENQUIRE ON WHATSAPP
+            </a>
+            <a href="#enquiry-form" class="btn btn-dark-outline" onclick="selectCategory('Two-Wheeler Batteries')">
+              SEND ENQUIRY <span>&nearr;</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Category 02 -->
+      <article class="category-card">
+        <div class="category-media chamfered-box">
+          <span class="category-tag">CARS &amp; SUVS</span>
+          <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1200&q=80" alt="Four-Wheeler & Car Batteries">
+        </div>
+        <div class="category-info">
+          <span class="category-num">02</span>
+          <h3>FOUR-WHEELER &amp; CAR BATTERIES</h3>
+          <p>Reliable starting power for hatchbacks, sedans, SUVs and MUVs with doorstep fitment support.</p>
+          <p class="brands-note">Available brands: Exide · Humsafar. Ask us for options that suit your vehicle or requirement.</p>
+          <div class="card-actions">
+            <a href="https://api.whatsapp.com/send?phone=919822070710&text=Hello%20KK%20BATT%20AGENCY,%20I%20would%20like%20to%20enquire%20about%20Car%20Batteries." target="_blank" class="btn btn-primary">
+              ENQUIRE ON WHATSAPP
+            </a>
+            <a href="#enquiry-form" class="btn btn-dark-outline" onclick="selectCategory('Four-Wheeler & Car Batteries')">
+              SEND ENQUIRY <span>&nearr;</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Category 03 -->
+      <article class="category-card">
+        <div class="category-media chamfered-box">
+          <span class="category-tag">THREE-WHEELERS</span>
+          <img src="https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=1200&q=80" alt="Auto-Rickshaw Batteries">
+        </div>
+        <div class="category-info">
+          <span class="category-num">03</span>
+          <h3>AUTO-RICKSHAW BATTERIES</h3>
+          <p>Batteries for passenger and cargo auto-rickshaws and three-wheelers that work hard on the road every day.</p>
+          <p class="brands-note">Available brands: Exide · Humsafar. Ask us for options that suit your vehicle or requirement.</p>
+          <div class="card-actions">
+            <a href="https://api.whatsapp.com/send?phone=919822070710&text=Hello%20KK%20BATT%20AGENCY,%20I%20would%20like%20to%20enquire%20about%20Auto-Rickshaw%20Batteries." target="_blank" class="btn btn-primary">
+              ENQUIRE ON WHATSAPP
+            </a>
+            <a href="#enquiry-form" class="btn btn-dark-outline" onclick="selectCategory('Auto-Rickshaw Batteries')">
+              SEND ENQUIRY <span>&nearr;</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Category 04 -->
+      <article class="category-card">
+        <div class="category-media chamfered-box">
+          <span class="category-tag">TRUCKS &amp; BUSES</span>
+          <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=1200&q=80" alt="Heavy Commercial Vehicle Batteries">
+        </div>
+        <div class="category-info">
+          <span class="category-num">04</span>
+          <h3>HEAVY COMMERCIAL VEHICLE BATTERIES</h3>
+          <p>Batteries for trucks, buses, tractors and other heavy commercial vehicles.</p>
+          <p class="brands-note">Available brands: Exide · Humsafar. Ask us for options that suit your vehicle or requirement.</p>
+          <div class="card-actions">
+            <a href="https://api.whatsapp.com/send?phone=919822070710&text=Hello%20KK%20BATT%20AGENCY,%20I%20would%20like%20to%20enquire%20about%20Heavy%20Commercial%20Batteries." target="_blank" class="btn btn-primary">
+              ENQUIRE ON WHATSAPP
+            </a>
+            <a href="#enquiry-form" class="btn btn-dark-outline" onclick="selectCategory('Heavy Commercial Vehicle Batteries')">
+              SEND ENQUIRY <span>&nearr;</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Category 05 & 06 Combined Highlight: Home & Commercial Power Backup -->
+      <article class="category-card">
+        <div class="category-media chamfered-box">
+          <span class="category-tag">UPS &amp; BACKUP SYSTEMS</span>
+          <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80" alt="Inverter and Backup Batteries">
+        </div>
+        <div class="category-info">
+          <span class="category-num">05 — 06</span>
+          <h3>INVERTER &amp; POWER BACKUP BATTERIES</h3>
+          <p>Battery solutions for home and commercial power backup systems, UPS setups, offices and shops.</p>
+          <p class="brands-note">Available brands: Exide · Humsafar. Ask us for options that suit your vehicle or requirement.</p>
+          <div class="card-actions">
+            <a href="https://api.whatsapp.com/send?phone=919822070710&text=Hello%20KK%20BATT%20AGENCY,%20I%20would%20like%20to%20enquire%20about%20Inverter%20Batteries." target="_blank" class="btn btn-primary">
+              ENQUIRE ON WHATSAPP
+            </a>
+            <a href="#enquiry-form" class="btn btn-dark-outline" onclick="selectCategory('Inverter Batteries')">
+              SEND ENQUIRY <span>&nearr;</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Category 07 -->
+      <article class="category-card">
+        <div class="category-info">
+          <span class="category-num">07</span>
+          <h3>OTHER AUTOMOTIVE &amp; INDUSTRIAL</h3>
+          <p>Other automotive and industrial battery solutions. Tell us your requirement and we will guide you.</p>
+          <p class="brands-note">Available brands: Exide · Humsafar. Ask us for options that suit your vehicle or requirement.</p>
+          <div class="card-actions">
+            <a href="https://api.whatsapp.com/send?phone=919822070710&text=Hello%20KK%20BATT%20AGENCY,%20I%20would%20like%20to%20enquire%20about%20Industrial%20Batteries." target="_blank" class="btn btn-primary">
+              ENQUIRE ON WHATSAPP
+            </a>
+            <a href="#enquiry-form" class="btn btn-dark-outline" onclick="selectCategory('Other Automotive & Industrial')">
+              SEND ENQUIRY <span>&nearr;</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Help Banner -->
+      <div class="help-banner">
+        <div class="help-text">
+          <h3>NOT SURE WHICH<br>BATTERY YOU NEED?</h3>
+          <p>Share your vehicle model or inverter details and we will help you choose.</p>
+        </div>
+        <div class="help-buttons">
+          <a href="https://api.whatsapp.com/send?phone=919822070710" target="_blank" class="btn-pill-green">WhatsApp<br>Us</a>
+          <a href="tel:+919822070710" class="btn-pill-yellow">+91<br>98220<br>70710</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact & Enquiry Section -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <div class="section-kicker">
+        <span class="line"></span> CONTACT US
+      </div>
+      <h2 class="section-heading">LET'S GET YOU<br>CHARGED UP.</h2>
+      <p class="section-subtext">
+        Call, WhatsApp or visit our showroom at Thermax Chowk. You can also send an enquiry below and we will get back to you.
+      </p>
+
+      <!-- Showroom Address Card -->
+      <div class="address-card">
+        <div class="address-header">
+          <div class="pin-box">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFD200" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+          </div>
+          <div>
+            <span class="card-micro-label">SHOWROOM ADDRESS</span>
+            <p class="address-text">
+              Shop No. 1, Sambhajinagar,<br>
+              Thermax Chowk, Pimpri-Chinchwad,<br>
+              Maharashtra 411019, India
+            </p>
+          </div>
+        </div>
+
+        <div class="address-cta-row">
+          <a href="tel:+919822070710" class="btn btn-primary full-width">Call Now</a>
+          <a href="https://api.whatsapp.com/send?phone=919822070710" target="_blank" class="btn btn-whatsapp full-width">WhatsApp</a>
+        </div>
+        <a href="https://www.google.com/maps/search/?api=1&query=KK+Batt+Agency+Thermax+Chowk+Pimpri+Chinchwad" target="_blank" class="btn btn-dark-outline full-width mt-12">
+          Get Directions on Google Maps
+        </a>
+      </div>
+
+      <!-- Enquiry Form Card -->
+      <div id="enquiry-form" class="enquiry-card">
+        <span class="card-micro-label">SEND AN ENQUIRY</span>
+        <h3>TELL US WHAT YOU NEED.</h3>
+
+        <form id="batteryForm">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="userName">Your name</label>
+              <input type="text" id="userName" placeholder="Full name" required>
+            </div>
+            <div class="form-group">
+              <label for="userPhone">Phone number</label>
+              <input type="tel" id="userPhone" placeholder="10-digit mobile" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="batteryCategory">Battery category</label>
+            <select id="batteryCategory">
+              <option value="Two-Wheeler Batteries">Two-Wheeler Batteries</option>
+              <option value="Four-Wheeler & Car Batteries">Four-Wheeler &amp; Car Batteries</option>
+              <option value="Auto-Rickshaw Batteries">Auto-Rickshaw Batteries</option>
+              <option value="Heavy Commercial Vehicle Batteries">Heavy Commercial Vehicle Batteries</option>
+              <option value="Inverter Batteries">Inverter Batteries</option>
+              <option value="Home & Commercial Power Backup">Home &amp; Commercial Power Backup</option>
+              <option value="Other Automotive & Industrial">Other Automotive &amp; Industrial</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="vehicleDetails">Vehicle / requirement (optional)</label>
+            <textarea id="vehicleDetails" rows="4" placeholder="e.g. vehicle make and model, or inverter details"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary full-width">
+            SEND ENQUIRY
+          </button>
+        </form>
+      </div>
+
+      <!-- Embedded Map Card -->
+      <div class="map-wrapper">
+        <iframe 
+          title="KK Batt Agency Location"
+          src="https://www.google.com/maps?q=Thermax+Chowk,+Sambhajinagar,+Pimpri-Chinchwad,+Maharashtra+411019&output=embed" 
+          width="100%" 
+          height="320" 
+          style="border:0;" 
+          allowfullscreen="" 
+          loading="lazy">
+        </iframe>
+      </div>
+
+      <!-- Yellow Google Business Profile Banner -->
+      <div class="google-promo-card">
+        <div class="star-icon">&#9733;</div>
+        <h3>FIND US ON GOOGLE</h3>
+        <p>View our Google Business Profile, or share your experience by leaving us a review.</p>
+        <a href="https://www.google.com/maps/search/?api=1&query=KK+Batt+Agency+Pimpri+Chinchwad" target="_blank" class="btn btn-navy full-width">
+          Google Business Profile <span>&nearr;</span>
+        </a>
+        <a href="https://www.google.com/maps/search/?api=1&query=KK+Batt+Agency+Pimpri+Chinchwad" target="_blank" class="btn btn-yellow-outline full-width mt-12">
+          &#9734; Write a Review
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <!-- Brand Column -->
+      <div class="footer-col">
+        <div class="brand-logo mb-16">
+          <div class="logo-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0A101D" stroke-width="2.5">
+              <rect x="2" y="7" width="16" height="12" rx="2" ry="2"></rect>
+              <line x1="22" y1="11" x2="22" y2="15"></line>
+              <polyline points="11 10 9 13 13 13 11 16"></polyline>
+            </svg>
+          </div>
+          <div class="logo-text">
+            <span class="logo-title">KK BATT AGENCY</span>
+          </div>
+        </div>
+        <p class="footer-desc">
+          The one-stop battery mall at Thermax Chowk. Authorised Exide and Humsafar dealers.
+        </p>
+        <p class="footer-address">
+          Shop No. 1, Sambhajinagar,<br>
+          Thermax Chowk, Pimpri-Chinchwad,<br>
+          Maharashtra 411019, India
+        </p>
+      </div>
+
+      <!-- Explore Links -->
+      <div class="footer-col">
+        <h4>EXPLORE</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#batteries">Batteries</a></li>
+          <li><a href="#brands">Brands</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Batteries Links -->
+      <div class="footer-col">
+        <h4>BATTERIES</h4>
+        <ul class="footer-links">
+          <li><a href="#batteries">Two-Wheeler Batteries</a></li>
+          <li><a href="#batteries">Four-Wheeler &amp; Car Batteries</a></li>
+          <li><a href="#batteries">Auto-Rickshaw Batteries</a></li>
+          <li><a href="#batteries">Heavy Commercial Vehicle Batteries</a></li>
+          <li><a href="#batteries">Inverter Batteries</a></li>
+          <li><a href="#batteries">Home &amp; Commercial Power Backup</a></li>
+          <li><a href="#batteries">Other Automotive &amp; Industrial</a></li>
+        </ul>
+      </div>
+
+      <!-- Reach Us -->
+      <div class="footer-col">
+        <h4>REACH US</h4>
+        <ul class="footer-links">
+          <li><a href="tel:+919822070710">+91 98220 70710</a></li>
+          <li><a href="tel:+917776069701">+91 77760 69701</a></li>
+          <li><a href="https://www.google.com/maps/search/?api=1&query=KK+Batt+Agency+Thermax+Chowk" target="_blank">Get Directions &nearr;</a></li>
+          <li><a href="https://www.google.com/maps/search/?api=1&query=KK+Batt+Agency+Thermax+Chowk" target="_blank">Google Business Profile</a></li>
+          <li><a href="https://www.google.com/maps/search/?api=1&query=KK+Batt+Agency+Thermax+Chowk" target="_blank">&#9734; Review us on Google</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-watermark">KK BATT</div>
+  </footer>
+
+  <script>
+    // Mobile Menu Toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const navOverlay = document.getElementById('navOverlay');
+    const overlayLinks = document.querySelectorAll('.overlay-links a');
+
+    menuToggle.addEventListener('click', () => {
+      menuToggle.classList.toggle('open');
+      navOverlay.classList.toggle('active');
+    });
+
+    overlayLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        menuToggle.classList.remove('open');
+        navOverlay.classList.remove('active');
+      });
+    });
+
+    // Auto-select battery category when clicking "SEND ENQUIRY" on a card
+    function selectCategory(categoryName) {
+      const select = document.getElementById('batteryCategory');
+      if (select) {
+        select.value = categoryName;
+      }
+    }
+
+    // Send Enquiry Form directly to WhatsApp
+    document.getElementById('batteryForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('userName').value;
+      const phone = document.getElementById('userPhone').value;
+      const category = document.getElementById('batteryCategory').value;
+      const details = document.getElementById('vehicleDetails').value;
+
+      const message = `Hello KK BATT AGENCY,%0A*Name:* ${encodeURIComponent(name)}%0A*Phone:* ${encodeURIComponent(phone)}%0A*Category:* ${encodeURIComponent(category)}%0A*Details:* ${encodeURIComponent(details || 'N/A')}`;
+      window.open(`https://api.whatsapp.com/send?phone=919822070710&text=${message}`, '_blank');
+    });
+  </script>
+</body>
+</html>
